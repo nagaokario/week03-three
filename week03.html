@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3人の自己紹介カード</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+
+<body class="bg-blue-50 min-h-screen">
+    <main class="max-w-5xl mx-auto p-8">
+        <header class="bg-white p-6 rounded-lg shadow-lg mb-8">
+            <h1 class="text-4xl font-bold text-center text-gray-600">自己紹介カード</h1>
+        </header>
+
+
+
+        <div class="flex flex-col md:flex-row flex-nowrap gap-6 justify-between items-stretch">
+
+            <div class="bg-white p-8 rounded-lg shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300 border-t-4 border-pink-600 w-full md:w-1/3 flex flex-col items-center text-center">
+                <div class="text-6xl mb-4">💜</div>
+                <img src="紫の上.jpg" alt="紫の上" class="w-40 h-40 object-cover rounded-full mb-4 shadow-md">
+                <h2 class="text-2xl font-semibold text-gray-800">紫の上</h2>
+                <p class="text-base text-gray-600 mt-3">源氏の最愛の女性。かわいそう</p>
+            </div>
+
+            <div class="bg-white p-8 rounded-lg shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300 border-t-4 border-yellow-500 w-full md:w-1/3 flex flex-col items-center text-center">
+                <div class="text-6xl mb-4">🧡</div>
+                <img src="IMG_1844.jpeg" alt="玉鬘" class="w-40 h-40 object-cover rounded-full mb-4 shadow-md">
+                <h2 class="text-2xl font-semibold text-gray-800">玉鬘</h2>
+                <p class="text-base text-gray-600 mt-3">美しく賢く強い女性。イメージカラーは山吹色。シンデレラストーリー</p>
+            </div>
+
+            <div class="bg-white p-8 rounded-lg shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300 border-t-4 border-purple-100 w-full md:w-1/3 flex flex-col items-center text-center">
+                <div class="text-6xl mb-4">🤍</div>
+                <img src="genji.jpg" alt="源氏" class="w-40 h-40 object-cover rounded-full mb-4 shadow-md">
+                <h2 class="text-2xl font-semibold text-gray-800">光源氏</h2>
+                <p class="text-base text-gray-600 mt-3">類まれなる美貌と才能を持つ貴公子。浮気性</p>
+            </div>
+
+        </div>
+    </main>
+</body>
+</html>
+
+<!--
+チェックリスト:
+1⃣ 3枚のカードが横並びで表示されること（十分な幅では横並び、狭い幅では縦並び）
+2⃣ 各カードに: アイコン（絵文字、`span`で大きめサイズ）、名前（`h2`）、説明（`p`）を含む
+3⃣ flex、gap、items-center、justify-between のいずれかを使用して横並びを実現
+4⃣ ページ全体に `max-w-*` と `mx-auto` を使って中央寄せ
+-->
